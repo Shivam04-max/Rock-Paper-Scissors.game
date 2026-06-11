@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <style>
+      .blue { fill: #2563EB; }
+      .gold { fill: #FBBF24; }
+      .white { fill: #2200ff; }
+    </style>
+  </defs>
+
+  <!-- Controller Body -->
+  <path class="blue"
+        d="M18 24
+           C14 24, 10 28, 10 34
+           C10 42, 15 48, 21 48
+           L26 43
+           H38
+           L43 48
+           C49 48, 54 42, 54 34
+           C54 28, 50 24, 46 24
+           Z"/>
+
+  <!-- D-Pad -->
+  <rect class="gold" x="18" y="30" width="8" height="3" rx="1"/>
+  <rect class="gold" x="20.5" y="27.5" width="3" height="8" rx="1"/>
+
+  <!-- Buttons -->
+  <circle class="gold" cx="42" cy="31" r="2.5"/>
+  <circle class="gold" cx="47" cy="35" r="2.5"/>
+
+  <!-- SGW -->
+  <text x="32"
+        y="58"
+        text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-weight="900"
+        font-size="10"
+        class="white">
+    SGW
+  </text>
+</svg>
